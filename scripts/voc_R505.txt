@@ -41,3 +41,22 @@ ET;éventuellement;possibly
 OU;engagé;commited / involved
 ET;injurier;to insult
 ET;crier;to scream
+OU;regagner / reconquerir;to recover
+ET;couple;guilty
+ET;etre condamner à mort;to be sentenced to death
+ET;bon debaras;good riddance
+ET;amical;friandly
+ET;le Pays de Galles;Wales
+ET;les gallois;the Welsh
+ET;largement;widely
+OU;un four / un fourneau;a furnace
+ET;de l'alliage;steel alloy
+ET;ahurissant;mindbogglin
+ET;une croyance;a belief
+ET;flux sanguin;blood flow
+ET;officiel;formal
+OU;retarder / differer;to delay
+ET;s'attendre à;to expect to
+ET;esclavage;slavery
+ET;à double foyer;bifocal
+ET;parmis;among

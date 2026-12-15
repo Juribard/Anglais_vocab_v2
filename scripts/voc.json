@@ -229,5 +229,109 @@
         "type": "ET",
         "m_fr": "crier",
         "m_en": "to scream"
+    },
+    {
+        "type": "OU",
+        "m_fr": [
+            "regagner",
+            "reconquerir"
+        ],
+        "m_en": "to recover"
+    },
+    {
+        "type": "ET",
+        "m_fr": "couple",
+        "m_en": "guilty"
+    },
+    {
+        "type": "ET",
+        "m_fr": "etre condamner à mort",
+        "m_en": "to be sentenced to death"
+    },
+    {
+        "type": "ET",
+        "m_fr": "bon debaras",
+        "m_en": "good riddance"
+    },
+    {
+        "type": "ET",
+        "m_fr": "amical",
+        "m_en": "friandly"
+    },
+    {
+        "type": "ET",
+        "m_fr": "le Pays de Galles",
+        "m_en": "Wales"
+    },
+    {
+        "type": "ET",
+        "m_fr": "les gallois",
+        "m_en": "the Welsh"
+    },
+    {
+        "type": "ET",
+        "m_fr": "largement",
+        "m_en": "widely"
+    },
+    {
+        "type": "OU",
+        "m_fr": [
+            "un four",
+            "un fourneau"
+        ],
+        "m_en": "a furnace"
+    },
+    {
+        "type": "ET",
+        "m_fr": "de l'alliage",
+        "m_en": "steel alloy"
+    },
+    {
+        "type": "ET",
+        "m_fr": "ahurissant",
+        "m_en": "mindbogglin"
+    },
+    {
+        "type": "ET",
+        "m_fr": "une croyance",
+        "m_en": "a belief"
+    },
+    {
+        "type": "ET",
+        "m_fr": "flux sanguin",
+        "m_en": "blood flow"
+    },
+    {
+        "type": "ET",
+        "m_fr": "officiel",
+        "m_en": "formal"
+    },
+    {
+        "type": "OU",
+        "m_fr": [
+            "retarder",
+            "differer"
+        ],
+        "m_en": "to delay"
+    },
+    {
+        "type": "ET",
+        "m_fr": "s'attendre à",
+        "m_en": "to expect to"
+    },
+    {
+        "type": "ET",
+        "m_fr": "esclavage",
+        "m_en": "slavery"
+    },
+    {
+        "type": "ET",
+        "m_fr": "à double foyer",
+        "m_en": "bifocal"
+    },
+    {
+        "type": "ET",
+        "m_fr": "parmis",
+        "m_en": "among"
     }
 ]
