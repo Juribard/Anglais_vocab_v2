@@ -45,7 +45,7 @@ OU;regagner / reconquerir;to recover
 ET;couple;guilty
 ET;etre condamner à mort;to be sentenced to death
 ET;bon debaras;good riddance
-ET;amical;friandly
+ET;amical;friendly
 ET;le Pays de Galles;Wales
 ET;les gallois;the Welsh
 ET;largement;widely
