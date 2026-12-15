@@ -42,7 +42,7 @@ OU;engagé;commited / involved
 ET;injurier;to insult
 ET;crier;to scream
 OU;regagner / reconquerir;to recover
-ET;couple;guilty
+ET;coupable;guilty
 ET;etre condamner à mort;to be sentenced to death
 ET;bon debaras;good riddance
 ET;amical;friendly
