@@ -240,7 +240,7 @@ const dictionnaire = [
     },
     {
         "type": "ET",
-        "m_fr": "couple",
+        "m_fr": "coupable",
         "m_en": "guilty"
     },
     {
@@ -256,7 +256,7 @@ const dictionnaire = [
     {
         "type": "ET",
         "m_fr": "amical",
-        "m_en": "friandly"
+        "m_en": "friendly"
     },
     {
         "type": "ET",
